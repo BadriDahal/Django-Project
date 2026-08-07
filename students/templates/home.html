@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>{{ name }}</h1>
+    <h1>Course: {{ course }}</h1>
+    <h1>Semester: {{ semester }}</h1>
+
+    {% if enrolled %}
+
+    <h1>{{college}}</h1>
+
+    {% else %}
+
+    <h1>Sorry dost</h1> 
+
+    {% endif %}
+</body>
+</html>
